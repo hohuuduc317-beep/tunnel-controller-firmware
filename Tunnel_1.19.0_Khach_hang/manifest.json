@@ -1,0 +1,19 @@
+{
+  "firmware": "1.19.0",
+  "firmware_register": 1190,
+  "mqtt_api": 1,
+  "register_map": 3,
+  "ota_revision": 3,
+  "sdk": "0.1.9",
+  "release_public_key_sha256": "ad129aa2f068dd6d8702844db75638d76a6e91782d828d92c62a0614056a5923",
+  "signed_file": {
+    "name": "TunnelESP32_v1_19_0_signed.bin",
+    "size": 1096721,
+    "sha256": "97b0894728e7a540fda0aa19dff9deded8e487201f83571c8f8bf48a88bedf5a"
+  },
+  "bootstrap": {
+    "name": "TunnelESP32_v1_19_0_bootstrap.bin",
+    "size": 1096608,
+    "sha256": "63a963097e0a413c95382ec07e5deaac56c3a63f400066314039bc8a5e2f9b1d"
+  }
+}
